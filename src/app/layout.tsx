@@ -4,14 +4,13 @@ import "@/resources/custom.css";
 
 import classNames from "classnames";
 
+import type { opacity, SpacingToken } from "@once-ui-system/core";
 import {
   Background,
   Column,
   Flex,
   Meta,
-  opacity,
   RevealFx,
-  SpacingToken,
 } from "@once-ui-system/core";
 import { Footer, Header, RouteGuard, Providers } from "@/components";
 import { baseURL, effects, fonts, style, dataStyle, home } from "@/resources";

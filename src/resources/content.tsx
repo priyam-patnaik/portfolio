@@ -102,9 +102,9 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Selene is a Jakarta-based design engineer with a passion for transforming complex challenges
-        into simple, elegant design solutions. Her work spans digital interfaces, interactive
-        experiences, and the convergence of design and technology.
+        Priyam is a Delhi-based design engineer with a passion for transforming complex challenges
+        into simple, elegant design solutions. His work spans digital interfaces, interactive
+        experiences, and the convergence of design and technology. 
       </>
     ),
   },
@@ -113,12 +113,12 @@ const about: About = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
+        company: "Fidelity International",
         timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        role: "Quality Engineer",
         achievements: [
           "Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user engagement and 30% faster load times.",
-          "Spearheaded the integration of AI tools into design workflows, enabling designers to iterate 50% faster.",
+          "Spearheaded the integration of Angular Web Upgrade for a project called Insight.",
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
@@ -131,9 +131,9 @@ const about: About = {
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "Highradius",
+        timeframe: "2021 - 2022",
+        role: "Intern",
         achievements: [
           "Developed a design system that unified the brand across multiple platforms, improving design consistency by 40%.",
           "Led a cross-functional team to launch a new product line, contributing to a 15% increase in overall company revenue.",
@@ -147,8 +147,8 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "SOA University",
+        description: <>Studied Computer Science and Engineering.</>,
       },
       {
         name: "Build the Future",
@@ -163,7 +163,12 @@ const about: About = {
       {
         title: "Figma",
         description: (
-          <>Able to prototype in Figma with Once UI with unnatural speed.</>
+          <>HTML
+          CSS
+          JavaScript
+          React
+          Git & GitHub
+          Vercel</>
         ),
         tags: [
           {
